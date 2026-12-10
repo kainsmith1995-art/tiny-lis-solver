@@ -1,5 +1,6 @@
 import bisect,glob,os
 f=glob.glob(os.getenv('MAKEFUN_INPUT_DIR','/input')+'/*')[0]
+a=open(f).read().split();t=int(a[0]);p=1;r=[]
 for _ in range(t):
  n=int(a[p]);p+=1;d=[]
  for x in map(int,a[p:p+n]):
