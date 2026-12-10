@@ -1,5 +1,5 @@
 import bisect,glob,os
-f=open(glob.glob(os.getenv('MAKEFUN_INPUT_DIR','/input')+'/*')[0]);t=int(f.readline());r=[]
+q=glob.glob(os.getenv('MAKEFUN_INPUT_DIR','/input')+'/*')[0];f=open(q);t=int(f.readline());r=[]
 for _ in range(t):
  n=int(f.readline());d=[]
  for x in map(int,f.readline().split()):
@@ -7,4 +7,4 @@ for _ in range(t):
   if i==len(d):d.append(x)
   else:d[i]=x
  r.append(str(len(d)))
-open(os.getenv('MAKEFUN_OUTPUT_DIR','/output')+'/'+f.rsplit('/',1)[1][:-3]+'.out','w').write('\n'.join(r))
+open(os.getenv('MAKEFUN_OUTPUT_DIR','/output')+'/'+q.rsplit('/',1)[1][:-3]+'.out','w').write('\n'.join(r))
